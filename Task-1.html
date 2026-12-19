@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Delicious Dishes</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            height: 98vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #7d9658;
+        }
+        main{
+            width: 80%;
+            height: 80vh;
+            background-color:wheat;
+        }
+        #Title{
+            display: block ;
+            justify-content:center;
+            
+        }
+        h2{
+            text-align: center;
+            font-size: 26px;
+            color: #1f1f1f;
+            margin-bottom: 18px;
+        }
+        ul{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+            margin-bottom: 32px;
+        }
+        ul li{
+            color: #666666;
+            font-size: 13px;
+            font-weight: 900;
+            cursor:pointer;
+        }
+        ul li.active{
+            color: #1f1f1f;
+            font-weight: 700;
+        }
+        .dishes-grid{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .dish-card{
+            background-color: #ffffff;
+            width:cal( 50% 10px);
+            border-radius: 10px;
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+        .dish-card::before{
+            content: "";
+            width: 65x;
+            height: 65px;
+            border-radius: 50%;
+            background-size: cover;
+            background-position: center;
+            flex-shrink: 0;
+        }
+        .dish-info h3{
+            font-size: 14px;
+            color: #1f1f1f;
+            margin-bottom: 6px;
+            font-weight: 700;
+        }
+        .dish-info p{
+            font-size: 12px;
+            color: #6b6b6b;
+            line-height: 1.4;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <main>
+        <div id="Title">
+            <div id="t.center">
+                <h4>Our Delicious Dishes</h4>
+        </div>
+            <div>
+                <ul>
+                    <li>Starters</li>
+                    <li>Main course</li>
+                    <li>Lunch</li>
+                    <li>Desserts</li>
+                    <li>Drinks</li>
+                 </ul>
+            </div>
+        </div>
+
+        <div id="card">
+            <div class="dish-card">
+                <div class="dish-info">
+                    <div class="card-left">
+                        <img scr="img/bruschetteta.JPG"alt="Bruschetta">           
+                    </div>
+                    <div class="card-right">
+                        <h3>Bruschetta</h3>
+                        <p>Toasted bread topped with fresh tomatoes, basil, garlic, and drizzled with olive oil.</p>
+                    </div> 
+                </div>
+            </div>
+         </div>
+
+        <div id="card">
+            <div class="dish-card">
+                <div class="dish-info">
+                    <div class="card-left">
+                        <img scr="img/.Chicken Wings"alt="Bruschetta">           
+                    </div>
+                    <div class="card-right">
+                        <h3>Chicken Wings</h3>
+                        <p>Crispy chicken served with a variety of
+                        flavorful souces.</p>
+                    </div>  
+                </div>
+            </div>
+        </div>
+
+        <div id="card">
+            <div class="dish-card">
+                <div class="dish-info">
+                    <div class="card-left">
+                        <img scr="img/bruschetteta.JPG"alt="Bruschetta">           
+                    </div>
+                    <div class="card-right">
+                        <h3>Daal Makhani</h3>
+                        <p>Whole black lentils and red kidney beans are slow cooked with spices, butter and cream.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="card">
+             <div class="dish-card">
+                <div class="dish-info">
+                    <div class="card-left">
+                        <img scr="img/bruschetteta.JPG"alt="Bruschetta">           
+                    </div>
+                    <div class="card-right">
+                        <h3>Tempura Prawns</h3>
+                        <p>Deep fried prawns served with sweet chilli mayo.</p>
+                    </div>
+                </div>
+             </div>
+        </div>
+
+    </main>
+</body>
+</html>
